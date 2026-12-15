@@ -30,7 +30,7 @@ Use the search box, or start from the lists below.
 - [[VIC-341310]] FY26/27 Asphalt Resurfacing of Various Arterial Roads and Freeways Within Metropolitan East ([[Department of Transport and Planning]], tender, added 2026-12-15)
 - [[VIC-341306]] Supply, Installation &amp; Maintenance of Emergency Generators ([[Fire Rescue Victoria]], tender, added 2026-12-15)
 
-…and 236 more added in the last 7 days.
+…and 238 more added in the last 7 days.
 
 ## Newest awarded contracts
 - [[CN4290174]] Grounds Maintenance Services - VIC ([[CSIRO]], starts 2027-01-11)
@@ -60,7 +60,6 @@ Use the search box, or start from the lists below.
 - [[VIC-340548]] Bogong High Plains Road between Chainage 10.16 KM to 10.30 KM, Landslide Rehabilitation ([[Department of Transport and Planning]], closes 2026-12-16)
 - [[VIC-342111]] Replacement &amp; Maintenance of TMV, RPZ &amp; trade Waste Systems ([[South West Healthcare]], closes 2026-12-16)
 - [[VIC-337640]] Hydrographic Services ([[Melbourne Water]], closes 2026-12-17)
-- [[VIC-337643]] Residential Tenancies Act (RTA) Safety Checks ([[Department of Families, Fairness and Housing - Homes Victoria & Director of Housing]], closes 2026-12-17)
 - [[VIC-340385]] Manhole and Sewer Pump Station Wet Well Refurbishments ([[East Gippsland Water]], closes 2026-12-17)
 - [[VIC-336978]] Station Pier marine infrastructure maintenance and pile rehabilitation works ([[Ports Victoria]], closes 2026-12-18)
 - [[VIC-341310]] FY26/27 Asphalt Resurfacing of Various Arterial Roads and Freeways Within Metropolitan East ([[Department of Transport and Planning]], closes 2026-12-18)
@@ -71,6 +70,7 @@ Use the search box, or start from the lists below.
 - [[VIC-341648]] Alpine Resorts Victoria Preferred Supplier Panel - Electrical ([[Alpine Resorts Victoria]], closes 2026-12-23)
 - [[VIC-341917]] Alpine Resorts Victoria Preferred Supplier Panel - Plumbing ([[Alpine Resorts Victoria]], closes 2026-12-23)
 - [[VIC-341306]] Supply, Installation &amp; Maintenance of Emergency Generators ([[Fire Rescue Victoria]], closes 2026-12-24)
+- [[VIC-337643]] Residential Tenancies Act (RTA) Safety Checks ([[Department of Families, Fairness and Housing - Homes Victoria & Director of Housing]], closes 2027-01-06)
 - [[VIC-341314]] Pavement Rehabilitation and Associated Works on Princes Highway (Southbound Carriageway) - Various Locations ([[Department of Transport and Planning]], closes 2027-01-13)
 - [[VIC-342651]] Pavement Rehabilitation and Associated Works on Princes Highway (Northbound Carriageway) - Various Locations ([[Department of Transport and Planning]], closes 2027-01-13)
 - [[VIC-339952]] Lake Bellfield conduit external coating renewal ([[Grampians Wimmera Mallee Water Corporation]], closes 2027-01-14)
@@ -97,7 +97,7 @@ Use the search box, or start from the lists below.
 7. [[Department of Foreign Affairs and Trade]] $81,914,908.17 (29 notices)
 8. [[Department of Foreign Affairs and Trade - Australian Aid Program]] $71,218,170.89 (1 notice)
 9. [[Reserve Bank of Australia]] $57,052,383.92 (2 notices)
-10. [[Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts]] $46,876,265.41 (13 notices)
+10. [[Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts]] $49,664,264.00 (15 notices)
 
 Contains AusTender data, Department of Finance (CC BY 3.0 AU)
 Source: Buying for Victoria, © State of Victoria

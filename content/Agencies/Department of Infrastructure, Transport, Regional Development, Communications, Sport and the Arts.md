@@ -1,16 +1,18 @@
 ---
 type: agency
-notice_count: 13
-total_value_aud: 46876265.41
+notice_count: 15
+total_value_aud: 49664264.00
 ---
 # Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts
 
-**Notices:** 13
-**Total value:** $46,876,265.41
+**Notices:** 15
+**Total value:** $49,664,264.00
 
 ## Notices
 - [[CN4287021]] DITRDCSA Canberra Accommodation Project One City Hill ($38,523,648.90)
 - [[CN4294820]] SLRCI ECI Head Contract ($7,634,851.95)
+- [[CN4200969]] Norfolk Island Residential Aged Care Stage 1 replacement project ($2,626,886.09)
+- [[CN3986265]] Electrical Services ($161,112.50)
 - [[CN4155631]] Environmental Impact Statement development and D.A submission ($154,327.30)
 - [[CN4144990]] Property management services in Greendale NSW ($140,000.00)
 - [[CN4244380]] Repairs and Maintenance to Rocky Point Fuel Facility Pump Shed ($122,000.00)
