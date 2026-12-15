@@ -1,0 +1,11 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+// Shown under every page.
+footer::after {
+  content: "Student project, not an official source. Check the original notice "
+    "before relying on anything here. Content will be removed on request.";
+  display: block;
+  margin-bottom: 2rem;
+}
