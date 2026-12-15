@@ -14,6 +14,8 @@ never from the AI.
 Use the search box, or start from the lists below.
 
 ## New this week
+- [[VIC-341109]] Gatehouse Building – External Maintenance Works ([[Ballarat General Cemeteries Trust]], tender, added 2026-12-16)
+- [[CN3400100]] Building and Construction Services ([[Department of Defence]], added 2026-12-16)
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960) ([[Department of Transport and Planning]], tender, added 2026-12-15)
 - [[VIC-343148]] Engineering &amp; Technical Advisory Services panel ([[Ports Victoria]], tender, added 2026-12-15)
 - [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen ([[Department of Transport and Planning]], tender, added 2026-12-15)
@@ -27,8 +29,6 @@ Use the search box, or start from the lists below.
 - [[VIC-341531]] ETP Bundle - Market Sounding ([[Melbourne Water]], tender, added 2026-12-15)
 - [[VIC-341515]] Toorloo Fire Station - Alterations &amp; Additions ([[Country Fire Authority Victoria]], tender, added 2026-12-15)
 - [[VIC-341314]] Pavement Rehabilitation and Associated Works on Princes Highway (Southbound Carriageway) - Various Locations ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-341310]] FY26/27 Asphalt Resurfacing of Various Arterial Roads and Freeways Within Metropolitan East ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-341306]] Supply, Installation &amp; Maintenance of Emergency Generators ([[Fire Rescue Victoria]], tender, added 2026-12-15)
 
 …and 238 more added in the last 7 days.
 
