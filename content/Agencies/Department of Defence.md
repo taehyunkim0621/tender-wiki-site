@@ -1,12 +1,12 @@
 ---
 type: agency
-notice_count: 566
-total_value_aud: 18436083202.39
+notice_count: 567
+total_value_aud: 18435736147.49
 ---
 # Department of Defence
 
-**Notices:** 566
-**Total value:** $18,436,083,202.39
+**Notices:** 567
+**Total value:** $18,435,736,147.49
 
 ## Notices
 - [[CN4095604]] Base Services ($3,389,643,138.05)
@@ -239,7 +239,6 @@ total_value_aud: 18436083202.39
 - [[CN4082539]] Infrastructure Works ($2,254,357.47)
 - [[CN4282415]] Infrastructure Works ($2,194,288.80)
 - [[CN4252691]] Civil Works ($2,162,062.85)
-- [[CN4274710]] Project Support Services ($2,091,100.00)
 - [[CN4282413]] Refurbishment Works ($2,090,866.17)
 - [[CN4263198]] Infrastructure Works ($2,079,353.32)
 - [[CN4248125]] Project Management Services ($2,050,111.80)
@@ -266,6 +265,7 @@ total_value_aud: 18436083202.39
 - [[CN4285507]] Refurbishment Works ($1,765,610.00)
 - [[CN4255303]] Building Works ($1,762,734.05)
 - [[CN4064187]] Electrical Infrastructure ($1,723,744.00)
+- [[CN4274710]] Project Support Services ($1,703,384.31)
 - [[CN4291752]] Building Works ($1,677,088.60)
 - [[CN4288368]] Building Works ($1,656,380.00)
 - [[CN4257245]] Building Works ($1,649,329.12)
@@ -522,6 +522,7 @@ total_value_aud: 18436083202.39
 - [[CN4289612]] Equipment Maintenance ($45,000.00)
 - [[CN4268736]] Vehicle Spare Parts ($44,097.24)
 - [[CN4287674]] Metal Sheets ($40,766.00)
+- [[CN4295600]] Vehicle Spare Parts ($40,660.79)
 - [[CN4295070]] Airfield Inspection Tools ($39,532.90)
 - [[CN4281193]] Ground Maintenance ($39,525.56)
 - [[CN4281188]] Reconstruction Works ($39,287.57)

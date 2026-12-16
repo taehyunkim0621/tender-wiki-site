@@ -14,7 +14,9 @@ never from the AI.
 Use the search box, or start from the lists below.
 
 ## New this week
+- [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians ([[Department of Transport and Planning]], tender, added 2026-12-16)
 - [[VIC-341109]] Gatehouse Building – External Maintenance Works ([[Ballarat General Cemeteries Trust]], tender, added 2026-12-16)
+- [[CN4295600]] Vehicle Spare Parts ([[Department of Defence]], added 2026-12-16)
 - [[CN3400100]] Building and Construction Services ([[Department of Defence]], added 2026-12-16)
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960) ([[Department of Transport and Planning]], tender, added 2026-12-15)
 - [[VIC-343148]] Engineering &amp; Technical Advisory Services panel ([[Ports Victoria]], tender, added 2026-12-15)
@@ -27,10 +29,8 @@ Use the search box, or start from the lists below.
 - [[VIC-341917]] Alpine Resorts Victoria Preferred Supplier Panel - Plumbing ([[Alpine Resorts Victoria]], tender, added 2026-12-15)
 - [[VIC-341648]] Alpine Resorts Victoria Preferred Supplier Panel - Electrical ([[Alpine Resorts Victoria]], tender, added 2026-12-15)
 - [[VIC-341531]] ETP Bundle - Market Sounding ([[Melbourne Water]], tender, added 2026-12-15)
-- [[VIC-341515]] Toorloo Fire Station - Alterations &amp; Additions ([[Country Fire Authority Victoria]], tender, added 2026-12-15)
-- [[VIC-341314]] Pavement Rehabilitation and Associated Works on Princes Highway (Southbound Carriageway) - Various Locations ([[Department of Transport and Planning]], tender, added 2026-12-15)
 
-…and 238 more added in the last 7 days.
+…and 240 more added in the last 7 days.
 
 ## Newest awarded contracts
 - [[CN4290174]] Grounds Maintenance Services - VIC ([[CSIRO]], starts 2027-01-11)
@@ -77,6 +77,7 @@ Use the search box, or start from the lists below.
 - [[VIC-341515]] Toorloo Fire Station - Alterations &amp; Additions ([[Country Fire Authority Victoria]], closes 2027-01-14)
 - [[VIC-342192]] CPJ Berthing Dolphin Fender Replacement ([[Port of Hastings Corporation]], closes 2027-01-14)
 - [[VIC-342803]] Pavement Rehabilitation and Associated Works Midland Highway Mooroopna ([[Department of Transport and Planning]], closes 2027-01-20)
+- [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians ([[Department of Transport and Planning]], closes 2027-01-20)
 - [[VIC-340962]] Design &amp; Construction of Dimboola WWTP 45ML Winter Storage ([[Grampians Wimmera Mallee Water Corporation]], closes 2027-01-21)
 - [[VIC-342350]] Asphalt Pavement Rehabilitation Western Highway, Nhill ([[Department of Transport and Planning]], closes 2027-01-22)
 - [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen ([[Department of Transport and Planning]], closes 2027-01-27)
@@ -88,7 +89,7 @@ Use the search box, or start from the lists below.
 - [[VIC-343148]] Engineering &amp; Technical Advisory Services panel ([[Ports Victoria]], closes 2027-02-15)
 
 ## Top agencies by total value
-1. [[Department of Defence]] $18,436,083,202.39 (566 notices)
+1. [[Department of Defence]] $18,435,736,147.49 (567 notices)
 2. [[CSIRO]] $411,773,947.90 (17 notices)
 3. [[Director of National Parks]] $132,795,918.59 (3 notices)
 4. [[National Gallery of Australia]] $126,003,522.87 (4 notices)

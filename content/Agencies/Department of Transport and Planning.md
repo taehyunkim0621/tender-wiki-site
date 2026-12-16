@@ -1,10 +1,10 @@
 ---
 type: agency
-notice_count: 9
+notice_count: 10
 ---
 # Department of Transport and Planning
 
-**Notices:** 9
+**Notices:** 10
 **Total value:** not published
 
 ## Notices
@@ -17,5 +17,6 @@ notice_count: 9
 - [[VIC-342803]] Pavement Rehabilitation and Associated Works Midland Highway Mooroopna
 - [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960)
+- [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians
 
 Source: Buying for Victoria, © State of Victoria
