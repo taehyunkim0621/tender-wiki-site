@@ -14,28 +14,32 @@ never from the AI.
 Use the search box, or start from the lists below.
 
 ## New this week
+- [[VIC-343395]] Installation of Traffic Signals and associated roadworks at the intersection of Eastern Beach Road and Princes Highway East ([[Department of Transport and Planning]], tender, added 2026-12-17)
+- [[CN4296157]] Watercraft Maintenance ([[Department of Defence]], added 2026-12-17)
+- [[CN4296123]] Laminated Glass ([[Department of Defence]], added 2026-12-17)
+- [[CN4295978]] ANGAU Support Cost (Papua New Guinea) ([[Department of Foreign Affairs and Trade - Australian Aid Program]], added 2026-12-17)
+- [[CN4295887]] Metal Sheets ([[Department of Defence]], added 2026-12-17)
+- [[CN4295743]] Infrastructure Works ([[Department of Defence]], added 2026-12-17)
+- [[CN4295742]] Building Works ([[Department of Defence]], added 2026-12-17)
+- [[CN4270767]] Project Management ([[Department of Defence]], added 2026-12-17)
+- [[CN4189058]] Refurbishment Works ([[Department of Defence]], added 2026-12-17)
+- [[CN4113223]] Project Management Services ([[Department of Defence]], added 2026-12-17)
+- [[CN3828033]] Project Management Services ([[Department of Defence]], added 2026-12-17)
+- [[CN3593217]] Project Management Services ([[Department of Defence]], added 2026-12-17)
 - [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians ([[Department of Transport and Planning]], tender, added 2026-12-16)
 - [[VIC-341109]] Gatehouse Building – External Maintenance Works ([[Ballarat General Cemeteries Trust]], tender, added 2026-12-16)
 - [[CN4295600]] Vehicle Spare Parts ([[Department of Defence]], added 2026-12-16)
-- [[CN3400100]] Building and Construction Services ([[Department of Defence]], added 2026-12-16)
-- [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960) ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-343148]] Engineering &amp; Technical Advisory Services panel ([[Ports Victoria]], tender, added 2026-12-15)
-- [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-342803]] Pavement Rehabilitation and Associated Works Midland Highway Mooroopna ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-342651]] Pavement Rehabilitation and Associated Works on Princes Highway (Northbound Carriageway) - Various Locations ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-342350]] Asphalt Pavement Rehabilitation Western Highway, Nhill ([[Department of Transport and Planning]], tender, added 2026-12-15)
-- [[VIC-342192]] CPJ Berthing Dolphin Fender Replacement ([[Port of Hastings Corporation]], tender, added 2026-12-15)
-- [[VIC-342111]] Replacement &amp; Maintenance of TMV, RPZ &amp; trade Waste Systems ([[South West Healthcare]], tender, added 2026-12-15)
-- [[VIC-341917]] Alpine Resorts Victoria Preferred Supplier Panel - Plumbing ([[Alpine Resorts Victoria]], tender, added 2026-12-15)
-- [[VIC-341648]] Alpine Resorts Victoria Preferred Supplier Panel - Electrical ([[Alpine Resorts Victoria]], tender, added 2026-12-15)
-- [[VIC-341531]] ETP Bundle - Market Sounding ([[Melbourne Water]], tender, added 2026-12-15)
 
-…and 240 more added in the last 7 days.
+…and 252 more added in the last 7 days.
 
 ## Newest awarded contracts
 - [[CN4290174]] Grounds Maintenance Services - VIC ([[CSIRO]], starts 2027-01-11)
+- [[CN4296123]] Laminated Glass ([[Department of Defence]], starts 2026-12-16)
+- [[CN4295887]] Metal Sheets ([[Department of Defence]], starts 2026-12-15)
+- [[CN4296157]] Watercraft Maintenance ([[Department of Defence]], starts 2026-12-14)
 - [[CN4295318]] Watercraft Maintenance ([[Department of Defence]], starts 2026-12-14)
 - [[CN4294069]] Building Maintenance ([[Department of Defence]], starts 2026-12-14)
+- [[CN4112211]] Project Management and Design Services ([[Department of Defence]], starts 2026-12-14)
 - [[CN4295240]] Lift Systems Maintenance at APH ([[Department of Parliamentary Services]], starts 2026-12-11)
 - [[CN4294815]] Building construction and support and maintenance and repair services ([[Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts]], starts 2026-12-11)
 - [[CN4295203]] Refurbishment Works ([[Department of Defence]], starts 2026-12-10)
@@ -49,16 +53,8 @@ Use the search box, or start from the lists below.
 - [[CN4294872]] Digital Display Installation ([[Department of Foreign Affairs and Trade]], starts 2026-12-07)
 - [[CN4294285]] Project Management ([[Department of Defence]], starts 2026-12-07)
 - [[CN4294284]] Project Management ([[Department of Defence]], starts 2026-12-07)
-- [[CN4294283]] Project Management ([[Department of Defence]], starts 2026-12-07)
-- [[CN4293826]] Project Management ([[Department of Defence]], starts 2026-12-07)
-- [[CN4293822]] Project Management ([[Department of Defence]], starts 2026-12-07)
-- [[CN4293821]] Project Management ([[Department of Defence]], starts 2026-12-07)
 
 ## Open tenders
-- [[VIC-339164]] Plant and Vehicle Equipment Servicing ([[Victoria Police]], closes 2026-12-16)
-- [[VIC-339961]] FY 26/27 Resurfacing of various roads within Hume Region (2) ([[Department of Transport and Planning]], closes 2026-12-16)
-- [[VIC-340548]] Bogong High Plains Road between Chainage 10.16 KM to 10.30 KM, Landslide Rehabilitation ([[Department of Transport and Planning]], closes 2026-12-16)
-- [[VIC-342111]] Replacement &amp; Maintenance of TMV, RPZ &amp; trade Waste Systems ([[South West Healthcare]], closes 2026-12-16)
 - [[VIC-337640]] Hydrographic Services ([[Melbourne Water]], closes 2026-12-17)
 - [[VIC-340385]] Manhole and Sewer Pump Station Wet Well Refurbishments ([[East Gippsland Water]], closes 2026-12-17)
 - [[VIC-336978]] Station Pier marine infrastructure maintenance and pile rehabilitation works ([[Ports Victoria]], closes 2026-12-18)
@@ -82,6 +78,7 @@ Use the search box, or start from the lists below.
 - [[VIC-342350]] Asphalt Pavement Rehabilitation Western Highway, Nhill ([[Department of Transport and Planning]], closes 2027-01-22)
 - [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen ([[Department of Transport and Planning]], closes 2027-01-27)
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960) ([[Department of Transport and Planning]], closes 2027-01-27)
+- [[VIC-343395]] Installation of Traffic Signals and associated roadworks at the intersection of Eastern Beach Road and Princes Highway East ([[Department of Transport and Planning]], closes 2027-01-27)
 - [[VIC-341125]] Manufacture, Supply &amp; Delivery of 1 x 2C Fire Fighting Vessel ([[Fire Rescue Victoria]], closes 2027-01-29)
 - [[VIC-340545]] Drouin District Mechanical Office ([[Country Fire Authority Victoria]], closes 2027-02-03)
 - [[VIC-339963]] Rutherglen Wastewater Treatment Plant and Reuse Upgrade ([[North East Water]], closes 2027-02-08)
@@ -89,14 +86,14 @@ Use the search box, or start from the lists below.
 - [[VIC-343148]] Engineering &amp; Technical Advisory Services panel ([[Ports Victoria]], closes 2027-02-15)
 
 ## Top agencies by total value
-1. [[Department of Defence]] $18,435,736,147.49 (567 notices)
+1. [[Department of Defence]] $18,472,377,896.71 (577 notices)
 2. [[CSIRO]] $411,773,947.90 (17 notices)
 3. [[Director of National Parks]] $132,795,918.59 (3 notices)
-4. [[National Gallery of Australia]] $126,003,522.87 (4 notices)
+4. [[National Gallery of Australia]] $126,090,547.68 (4 notices)
 5. [[Department of Finance]] $117,997,871.25 (5 notices)
 6. [[Department of Parliamentary Services]] $107,405,947.52 (16 notices)
 7. [[Department of Foreign Affairs and Trade]] $81,914,908.17 (29 notices)
-8. [[Department of Foreign Affairs and Trade - Australian Aid Program]] $71,218,170.89 (1 notice)
+8. [[Department of Foreign Affairs and Trade - Australian Aid Program]] $71,268,504.58 (2 notices)
 9. [[Reserve Bank of Australia]] $57,052,383.92 (2 notices)
 10. [[Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts]] $49,664,264.00 (15 notices)
 

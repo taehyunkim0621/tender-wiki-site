@@ -1,12 +1,12 @@
 ---
 type: supplier
-notice_count: 21
-total_value_aud: 160024423.77
+notice_count: 22
+total_value_aud: 162931552.16
 ---
 # GHD PTY LTD
 
-**Notices:** 21
-**Total value:** $160,024,423.77
+**Notices:** 22
+**Total value:** $162,931,552.16
 
 ## Notices
 - [[CN4054397]] Project Services ($58,457,530.85)
@@ -20,6 +20,7 @@ total_value_aud: 160024423.77
 - [[CN4088408]] Project Management and Contract Administration ($5,409,668.42)
 - [[CN3974256]] Design Services ($3,984,409.19)
 - [[CN4077798]] Project Management ($3,671,402.43)
+- [[CN3828033]] Project Management Services ($2,907,128.39)
 - [[CN4292905]] Constructions and Maintenance Services ($1,938,569.60)
 - [[CN4196118]] Project Management Services ($1,852,439.74)
 - [[CN3925638]] AMBLS Professional Services ($1,381,010.86)

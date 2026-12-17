@@ -1,12 +1,12 @@
 ---
 type: supplier
 notice_count: 12
-total_value_aud: 183003993.56
+total_value_aud: 183615599.89
 ---
 # JACOBS GROUP (AUSTRALIA) PTY LTD
 
 **Notices:** 12
-**Total value:** $183,003,993.56
+**Total value:** $183,615,599.89
 
 ## Notices
 - [[CN3921173]] Environmental Management ($96,607,083.41)
@@ -14,7 +14,7 @@ total_value_aud: 183003993.56
 - [[CN4095611]] Design Services ($12,295,273.10)
 - [[CN3844200]] Development Phase ($11,857,811.11)
 - [[CN4168410]] Vehicle Storage Area ($9,090,177.92)
-- [[CN4112211]] Project Management and Design Services ($6,977,527.64)
+- [[CN4112211]] Project Management and Design Services ($7,589,133.97)
 - [[CN4060820]] Project Management Services ($5,397,458.00)
 - [[CN4179583]] Design Services ($3,363,870.40)
 - [[CN4272423]] Design Services Consultant ($3,299,176.10)

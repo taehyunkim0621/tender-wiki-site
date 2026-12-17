@@ -1,12 +1,12 @@
 ---
 type: agency
-notice_count: 567
-total_value_aud: 18435736147.49
+notice_count: 577
+total_value_aud: 18472377896.71
 ---
 # Department of Defence
 
-**Notices:** 567
-**Total value:** $18,435,736,147.49
+**Notices:** 577
+**Total value:** $18,472,377,896.71
 
 ## Notices
 - [[CN4095604]] Base Services ($3,389,643,138.05)
@@ -25,7 +25,7 @@ total_value_aud: 18435736147.49
 - [[CN3579917]] Construction Support Services ($323,924,454.01)
 - [[CN4230365]] Construction Services ($239,327,825.11)
 - [[CN3888670]] Maintenance Services ($234,425,859.69)
-- [[CN4255306]] Building Works ($228,305,752.90)
+- [[CN4255306]] Building Works ($228,597,236.15)
 - [[CN4128648]] Base Services ($223,678,118.57)
 - [[CN4044357]] Construction Services ($209,762,643.99)
 - [[CN3888678]] Airfield Works ($205,759,090.31)
@@ -57,7 +57,7 @@ total_value_aud: 18435736147.49
 - [[CN3874769]] Building Services ($39,143,962.69)
 - [[CN4132435]] Construction Support Services ($37,706,350.80)
 - [[CN4191553]] Construction Services ($36,586,077.64)
-- [[CN3773047]] Building Works ($36,354,257.42)
+- [[CN3773047]] Building Works ($36,537,762.39)
 - [[CN4190408]] Base Support Services ($35,519,268.80)
 - [[CN3911115]] Facilities Construction ($35,194,531.23)
 - [[CN3879105]] Facilities Modernisation ($33,356,910.60)
@@ -67,9 +67,9 @@ total_value_aud: 18435736147.49
 - [[CN3835796]] Building Construction Services ($28,561,686.62)
 - [[CN4078579]] Project Support Services ($27,623,883.65)
 - [[CN3976923]] Construction Services ($27,232,595.85)
-- [[CN4219478]] Project Support Services ($26,543,329.31)
+- [[CN4219478]] Project Support Services ($27,148,329.31)
 - [[CN4101575]] Building Works ($24,857,042.61)
-- [[CN4202011]] Facility Construction Services ($24,534,894.91)
+- [[CN4202011]] Facility Construction Services ($24,566,794.91)
 - [[CN4103137]] Construction Services ($24,150,136.67)
 - [[CN3764138]] Building Management Services ($24,024,809.60)
 - [[CN4227596]] Facilities Fit Out ($23,639,240.90)
@@ -97,6 +97,7 @@ total_value_aud: 18435736147.49
 - [[CN4048723]] Design and Construction Services ($14,225,814.79)
 - [[CN4182055]] Facilities Design Services ($14,132,378.58)
 - [[CN3730612]] Construction Support Services ($14,023,010.61)
+- [[CN3593217]] Project Management Services ($14,003,083.22)
 - [[CN4210125]] Refurbishment Works ($13,134,657.23)
 - [[CN4230355]] Project Management Services ($13,001,238.88)
 - [[CN4168783]] Building Works ($12,956,371.48)
@@ -129,6 +130,7 @@ total_value_aud: 18435736147.49
 - [[CN4248116]] Refurbishment Works ($8,205,089.48)
 - [[CN4017588]] Refurbishment Services ($7,773,883.25)
 - [[CN4283289]] Safety Works ($7,599,904.40)
+- [[CN4112211]] Project Management and Design Services ($7,589,133.97)
 - [[CN3942281]] Design Services ($7,545,944.40)
 - [[CN4022466]] Refurbishment Works ($7,487,461.50)
 - [[CN4127495]] Refurbishment Works ($7,470,625.58)
@@ -136,7 +138,6 @@ total_value_aud: 18435736147.49
 - [[CN4086703]] Building and Construction Services ($7,377,340.91)
 - [[CN4134609]] Design Services ($7,191,088.30)
 - [[CN3940492]] Project Management Services ($7,015,111.03)
-- [[CN4112211]] Project Management and Design Services ($6,977,527.64)
 - [[CN4257252]] Building Works ($6,975,272.34)
 - [[CN4259343]] Building Works ($6,894,449.10)
 - [[CN3890050]] Barracks Redevelopment ($6,755,581.26)
@@ -145,6 +146,7 @@ total_value_aud: 18435736147.49
 - [[CN4270810]] Building Construction Services ($6,682,500.00)
 - [[CN4147685]] Construction Services ($6,674,966.52)
 - [[CN4293824]] Building Works ($6,568,024.10)
+- [[CN4295742]] Building Works ($6,568,024.10)
 - [[CN4125018]] Building construction and support and maintenance and repair service ($6,521,799.51)
 - [[CN4161364]] Project Management Services ($6,503,985.57)
 - [[CN4217593]] Construction Services ($6,301,897.80)
@@ -183,6 +185,7 @@ total_value_aud: 18435736147.49
 - [[CN4124220]] Infrastructure Works ($4,416,962.97)
 - [[CN4285194]] Project Management ($4,400,000.00)
 - [[CN4291758]] Infrastructure Works ($4,394,352.60)
+- [[CN4295743]] Infrastructure Works ($4,394,352.60)
 - [[CN4183902]] Design and Construct Services ($4,392,126.01)
 - [[CN3871612]] Electrical Works ($4,337,008.96)
 - [[CN4168782]] Building Works ($4,333,238.93)
@@ -194,6 +197,7 @@ total_value_aud: 18435736147.49
 - [[CN4291757]] Infrastructure Works ($4,064,841.80)
 - [[CN3400100]] Building and Construction Services ($4,037,743.88)
 - [[CN3974256]] Design Services ($3,984,409.19)
+- [[CN4113223]] Project Management Services ($3,968,818.35)
 - [[CN4019111]] Refurbishment Works ($3,964,569.13)
 - [[CN4030597]] Refurbishment Works ($3,963,446.07)
 - [[CN4289545]] Building Works ($3,869,178.38)
@@ -222,8 +226,10 @@ total_value_aud: 18435736147.49
 - [[CN4282419]] Refurbishment Works ($3,011,600.66)
 - [[CN4249687]] Project Management and Contract Administration Services ($2,972,635.60)
 - [[CN4280672]] Project Management ($2,925,022.17)
+- [[CN3828033]] Project Management Services ($2,907,128.39)
 - [[CN4284332]] Building Works ($2,896,797.20)
 - [[CN4273923]] Building Works ($2,895,554.88)
+- [[CN4189058]] Refurbishment Works ($2,895,249.51)
 - [[CN4079680]] Construction Support Services ($2,885,281.19)
 - [[CN4285196]] Project Management and Contract Administration Services ($2,831,496.80)
 - [[CN4123415]] Refurbishment Works ($2,731,075.91)
@@ -450,6 +456,7 @@ total_value_aud: 18435736147.49
 - [[CN4227874]] Building Works ($203,231.49)
 - [[CN4261402]] Project Management ($202,961.93)
 - [[CN4227612]] Project Management ($198,494.13)
+- [[CN4227566]] Building Works ($197,145.43)
 - [[CN4230118]] Project Management ($193,931.93)
 - [[CN4230102]] Project Management ($190,216.64)
 - [[CN4226498]] Building Works ($186,643.04)
@@ -487,7 +494,6 @@ total_value_aud: 18435736147.49
 - [[CN4227573]] Project Management ($111,214.13)
 - [[CN4226554]] Project Management ($109,203.76)
 - [[CN4230359]] Project Management Support Services ($106,026.17)
-- [[CN4227566]] Building Works ($104,363.17)
 - [[CN4176373]] Plumbing Spares for Aircrafts ($104,019.08)
 - [[CN4287145]] Road Grading ($99,429.00)
 - [[CN4231336]] Project Management ($92,216.30)
@@ -521,6 +527,7 @@ total_value_aud: 18435736147.49
 - [[CN4294440]] Communication Services ($48,285.49)
 - [[CN4289612]] Equipment Maintenance ($45,000.00)
 - [[CN4268736]] Vehicle Spare Parts ($44,097.24)
+- [[CN4270767]] Project Management ($43,855.72)
 - [[CN4287674]] Metal Sheets ($40,766.00)
 - [[CN4295600]] Vehicle Spare Parts ($40,660.79)
 - [[CN4295070]] Airfield Inspection Tools ($39,532.90)
@@ -548,11 +555,13 @@ total_value_aud: 18435736147.49
 - [[CN4280885]] Watercraft Spare Parts ($19,305.00)
 - [[CN4288748]] Aircraft Spare Parts ($19,165.54)
 - [[CN4289123]] Base Maintenance ($17,900.00)
+- [[CN4296157]] Watercraft Maintenance ($17,545.00)
 - [[CN4283236]] Metal Sheets ($17,333.43)
 - [[CN4289690]] Electrical Services ($17,178.50)
 - [[CN4285243]] Electrical Services ($17,104.58)
 - [[CN4285244]] Electrical Services ($17,104.57)
 - [[CN4288948]] Laminated Glass ($16,694.70)
+- [[CN4296123]] Laminated Glass ($16,382.52)
 - [[CN4285089]] Construction Support Services ($16,201.77)
 - [[CN4291647]] Interior Finishing ($16,159.00)
 - [[CN4289162]] Maintenance Equipment ($15,581.27)
@@ -566,6 +575,7 @@ total_value_aud: 18435736147.49
 - [[CN4253242]] Project Management ($11,628.47)
 - [[CN4288108]] Fencing Installation Services ($11,491.01)
 - [[CN4288422]] Building Support and Construction Services ($11,341.12)
+- [[CN4295887]] Metal Sheets ($11,033.00)
 - [[CN4290357]] Range Maintenance ($11,000.00)
 - [[CN4040102]] Alarm Systems ($10,659.00)
 - [[CN4289169]] Construction Services ($10,450.00)

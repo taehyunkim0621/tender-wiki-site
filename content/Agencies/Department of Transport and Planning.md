@@ -1,10 +1,10 @@
 ---
 type: agency
-notice_count: 10
+notice_count: 11
 ---
 # Department of Transport and Planning
 
-**Notices:** 10
+**Notices:** 11
 **Total value:** not published
 
 ## Notices
@@ -18,5 +18,6 @@ notice_count: 10
 - [[VIC-342876]] Replacement of Barr Creek Bridge, Murray Valley Highway, Cullen
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960)
 - [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians
+- [[VIC-343395]] Installation of Traffic Signals and associated roadworks at the intersection of Eastern Beach Road and Princes Highway East
 
 Source: Buying for Victoria, © State of Victoria
