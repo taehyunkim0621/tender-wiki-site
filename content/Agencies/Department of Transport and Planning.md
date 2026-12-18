@@ -1,10 +1,10 @@
 ---
 type: agency
-notice_count: 12
+notice_count: 13
 ---
 # Department of Transport and Planning
 
-**Notices:** 12
+**Notices:** 13
 **Total value:** not published
 
 ## Notices
@@ -20,5 +20,6 @@ notice_count: 12
 - [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians
 - [[VIC-343395]] Installation of Traffic Signals and associated roadworks at the intersection of Eastern Beach Road and Princes Highway East
 - [[VIC-343449]] Site Remediation and Enabling works at 61-77 Nolan Street Bendigo
+- [[VIC-343569]] Asphalt Resurfacing Works in Barwon South West Region – FY 26/27
 
 Source: Buying for Victoria, © State of Victoria

@@ -1,12 +1,12 @@
 ---
 type: agency
-notice_count: 35
-total_value_aud: 45554660.20
+notice_count: 36
+total_value_aud: 45751503.55
 ---
 # Australian Federal Police
 
-**Notices:** 35
-**Total value:** $45,554,660.20
+**Notices:** 36
+**Total value:** $45,751,503.55
 
 ## Notices
 - [[CN4216678]] Provision of building support services ($7,580,773.72)
@@ -22,6 +22,7 @@ total_value_aud: 45554660.20
 - [[CN4257572]] Provision of fencing services ($300,000.00)
 - [[CN4260177]] Provision of nonresidential building construction services ($292,677.99)
 - [[CN4138658]] Provision of building construction and support services ($250,000.03)
+- [[CN4296637]] Provision of remediation works ($196,843.35)
 - [[CN4283009]] Provision of building refurbishment services ($193,059.21)
 - [[CN4267416]] Provision of landscaping ($183,235.00)
 - [[CN4288684]] Provision of construction services ($169,450.00)
