@@ -1,10 +1,10 @@
 ---
 type: agency
-notice_count: 11
+notice_count: 12
 ---
 # Department of Transport and Planning
 
-**Notices:** 11
+**Notices:** 12
 **Total value:** not published
 
 ## Notices
@@ -19,5 +19,6 @@ notice_count: 11
 - [[VIC-343285]] Pavement Rehabilitation – Calder Alternative Highway, Lockwood (SRRS CH11700–CH12240 &amp; SRRS CH12540-12960)
 - [[VIC-343385]] 2026/27 Asphalt Resurfacing Uplift Program Loddon Mallee - Grampians
 - [[VIC-343395]] Installation of Traffic Signals and associated roadworks at the intersection of Eastern Beach Road and Princes Highway East
+- [[VIC-343449]] Site Remediation and Enabling works at 61-77 Nolan Street Bendigo
 
 Source: Buying for Victoria, © State of Victoria

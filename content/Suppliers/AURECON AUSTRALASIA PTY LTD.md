@@ -1,16 +1,17 @@
 ---
 type: supplier
-notice_count: 98
-total_value_aud: 90342972.38
+notice_count: 99
+total_value_aud: 99075784.87
 ---
 # AURECON AUSTRALASIA PTY LTD
 
-**Notices:** 98
-**Total value:** $90,342,972.38
+**Notices:** 99
+**Total value:** $99,075,784.87
 
 ## Notices
 - [[CN3822082]] Australian Centre for Disease Preparedness (ACDP) Part Life Refit (APLR) Project - Design Services ($20,817,694.57)
 - [[CN3833309]] Project Management ($10,439,120.85)
+- [[CN4216151]] Project Manager and Contract Administrator ($8,732,812.49)
 - [[CN4194664]] Project Services ($4,215,968.52)
 - [[CN4079680]] Construction Support Services ($2,885,281.19)
 - [[CN4285196]] Project Management and Contract Administration Services ($2,831,496.80)

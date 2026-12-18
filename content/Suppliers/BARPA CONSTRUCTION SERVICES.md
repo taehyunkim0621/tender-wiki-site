@@ -1,15 +1,15 @@
 ---
 type: supplier
 notice_count: 8
-total_value_aud: 153631835.33
+total_value_aud: 153731911.55
 ---
 # BARPA CONSTRUCTION SERVICES
 
 **Notices:** 8
-**Total value:** $153,631,835.33
+**Total value:** $153,731,911.55
 
 ## Notices
-- [[CN4140427]] Site Preparation Services ($45,467,875.89)
+- [[CN4140427]] Site Preparation Services ($45,567,952.11)
 - [[CN3911115]] Facilities Construction ($35,194,531.23)
 - [[CN4227596]] Facilities Fit Out ($23,639,240.90)
 - [[CN3997303]] Building Construction and Support and Maintenance and Repair Services ($18,888,331.55)

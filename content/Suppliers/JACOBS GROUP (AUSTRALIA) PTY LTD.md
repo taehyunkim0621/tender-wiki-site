@@ -1,12 +1,12 @@
 ---
 type: supplier
-notice_count: 12
-total_value_aud: 183615599.89
+notice_count: 13
+total_value_aud: 184475306.26
 ---
 # JACOBS GROUP (AUSTRALIA) PTY LTD
 
-**Notices:** 12
-**Total value:** $183,615,599.89
+**Notices:** 13
+**Total value:** $184,475,306.26
 
 ## Notices
 - [[CN3921173]] Environmental Management ($96,607,083.41)
@@ -21,5 +21,6 @@ total_value_aud: 183615599.89
 - [[CN4156569]] Project Management Services ($3,178,001.13)
 - [[CN3810580]] Development Services ($2,552,821.70)
 - [[CN3825441]] Construction and Maintenance Support Services ($1,152,197.20)
+- [[CN3929328]] Building Upgrade ($859,706.37)
 
 Contains AusTender data, Department of Finance (CC BY 3.0 AU)

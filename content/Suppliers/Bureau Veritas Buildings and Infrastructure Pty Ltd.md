@@ -1,12 +1,12 @@
 ---
 type: supplier
-notice_count: 25
-total_value_aud: 53983926.68
+notice_count: 26
+total_value_aud: 54241064.88
 ---
 # Bureau Veritas Buildings and Infrastructure Pty Ltd
 
-**Notices:** 25
-**Total value:** $53,983,926.68
+**Notices:** 26
+**Total value:** $54,241,064.88
 
 ## Notices
 - [[CN4190470]] Base Support Services ($41,395,561.45)
@@ -26,6 +26,7 @@ total_value_aud: 53983926.68
 - [[CN4259340]] Project Management ($268,205.30)
 - [[CN4259333]] Project Management ($267,276.90)
 - [[CN4230145]] Project Management ($267,180.10)
+- [[CN4263199]] Project Management Support Services ($257,138.20)
 - [[CN4230099]] Project Management ($219,480.80)
 - [[CN4291129]] Project Management ($208,870.81)
 - [[CN4230151]] Project Management ($204,384.40)

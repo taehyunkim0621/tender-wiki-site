@@ -1,15 +1,16 @@
 ---
 type: supplier
-notice_count: 58
-total_value_aud: 77350215.17
+notice_count: 61
+total_value_aud: 86154730.44
 ---
 # MOTT MACDONALD AUSTRALIA PTY LIMITED
 
-**Notices:** 58
-**Total value:** $77,350,215.17
+**Notices:** 61
+**Total value:** $86,154,730.44
 
 ## Notices
 - [[CN4190408]] Base Support Services ($35,519,268.80)
+- [[CN4111321]] Design Services ($8,178,280.28)
 - [[CN3942281]] Design Services ($7,545,944.40)
 - [[CN3890050]] Barracks Redevelopment ($6,755,581.26)
 - [[CN4231862]] Technical Support ($4,560,707.80)
@@ -28,9 +29,9 @@ total_value_aud: 77350215.17
 - [[CN4255296]] Project Management ($528,367.74)
 - [[CN4230106]] Project Management ($525,548.80)
 - [[CN4230301]] Project Management ($506,674.91)
+- [[CN4230089]] Project Management ($486,330.74)
 - [[CN4280670]] Project Management Support Services ($440,591.12)
 - [[CN4230135]] Project Management ($419,813.71)
-- [[CN4230089]] Project Management ($411,900.41)
 - [[CN4257242]] Project Management ($406,729.78)
 - [[CN4246837]] Project Management ($404,402.09)
 - [[CN4280666]] Project Management Support Services ($401,789.45)
@@ -39,6 +40,7 @@ total_value_aud: 77350215.17
 - [[CN4271799]] Project Management ($391,963.56)
 - [[CN4230201]] Project Management ($384,621.35)
 - [[CN4230154]] Project Management ($372,390.84)
+- [[CN4276809]] Project Management ($344,750.95)
 - [[CN4271408]] Project Management ($343,958.29)
 - [[CN4289544]] Project Management ($337,556.71)
 - [[CN4257253]] Project Management ($308,800.16)
@@ -52,6 +54,7 @@ total_value_aud: 77350215.17
 - [[CN4280667]] Project Management Support Services ($218,583.68)
 - [[CN4252351]] Project Management ($214,012.81)
 - [[CN4230196]] Project Management ($208,784.21)
+- [[CN4230253]] Project Management ($207,053.71)
 - [[CN4261402]] Project Management ($202,961.93)
 - [[CN4230102]] Project Management ($190,216.64)
 - [[CN4284330]] Project Management ($186,404.62)
